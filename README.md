@@ -7,7 +7,7 @@
 I build small, fast, zero-dependency tools for the web — sliders, form controls, animation engines and WordPress toolkits.
 
 [![GitHub followers](https://img.shields.io/github/followers/akhtar1985?label=Followers&style=for-the-badge&logo=github&color=181717)](https://github.com/akhtar1985?tab=followers)
-[![Repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fakhtar1985&query=%24.public_repos&label=Repos&style=for-the-badge&logo=github&color=181717)](https://github.com/akhtar1985?tab=repositories)
+[![Repositories](https://img.shields.io/badge/Repos-9-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akhtar1985?tab=repositories)
 
 </div>
 
