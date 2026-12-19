@@ -44,12 +44,12 @@ I build small, fast, zero-dependency tools for the web — sliders, form control
 
 | Project | What it does | Links |
 | --- | --- | --- |
-| **[zidan-select](https://github.com/akhtar1985/zidan-select)** | Zero-dependency form controls — select, checkbox, switch, radio, file upload, range, steppers and more. 5 themes, native validation. | [Live demo](https://akhtar1985.github.io/zidan-select/) |
-| **[anime-carousel](https://github.com/akhtar1985/anime-carousel)** | Carousel plugin powered by Anime.js v4 — 13 animated modes, coverflow, wheel and helix layouts, clone-free infinite loop, no build step. | [Live demo](https://akhtar1985.github.io/anime-carousel/) |
-| **[zikra-slider-pro](https://github.com/akhtar1985/zikra-slider-pro)** | Small, accessible carousel engine — 7 layouts, parallax, GSAP / Anime.js / Motion support and full `destroy()` restore. | [Live demo](https://akhtar1985.github.io/zikra-slider-pro/) |
+| **[zidan-select](https://github.com/akhtar1985/zidan-select)** | Zero-dependency form controls — select, checkbox, switch, radio, file upload, range, steppers and more. 5 themes, native validation. | [Demo](https://akhtar1985.github.io/zidan-select/) |
+| **[anime-carousel](https://github.com/akhtar1985/anime-carousel)** | Carousel plugin powered by Anime.js v4 — 13 animated modes, coverflow, wheel and helix layouts, clone-free infinite loop, no build step. | [Demo](https://akhtar1985.github.io/anime-carousel/) |
+| **[zikra-slider-pro](https://github.com/akhtar1985/zikra-slider-pro)** | Small, accessible carousel engine — 7 layouts, parallax, GSAP / Anime.js / Motion support and full `destroy()` restore. | [Demo](https://akhtar1985.github.io/zikra-slider-pro/) |
 | **[ACF-CraftStudio](https://github.com/akhtar1985/ACF-CraftStudio)** | Developer toolkit for WordPress + Advanced Custom Fields — scaffolding, ACF code generator, code auditor and WP-CLI suite. | [Repo](https://github.com/akhtar1985/ACF-CraftStudio) |
-| **[ar-universal-animation-engine](https://github.com/akhtar1985/ar-universal-animation-engine)** | Animation engine for DOM, SVG, Canvas and 3D with timelines, interactions, parallax and a plugin API. | [Live demo](https://akhtar1985.github.io/ar-universal-animation-engine/) |
-| **[advanced-size-chart](https://github.com/akhtar1985/advanced-size-chart)** | Shopify size-guide app — multiple charts per store, auto-assignment by collection, vendor or type, unit conversion, "Find my size" calculator and 8 widget languages. | [Live demo](https://akhtar1985.github.io/advanced-size-chart/) |
+| **[ar-universal-animation-engine](https://github.com/akhtar1985/ar-universal-animation-engine)** | Animation engine for DOM, SVG, Canvas and 3D with timelines, interactions, parallax and a plugin API. | [Demo](https://akhtar1985.github.io/ar-universal-animation-engine/) |
+| **[advanced-size-chart](https://github.com/akhtar1985/advanced-size-chart)** | Shopify size-guide app — multiple charts per store, auto-assignment by collection, vendor or type, unit conversion, "Find my size" calculator and 8 widget languages. | [Demo](https://akhtar1985.github.io/advanced-size-chart/) |
 
 **More projects:** [wp-corekit](https://github.com/akhtar1985/wp-corekit) — optional WordPress utilities for shared hosting · [shopify](https://github.com/akhtar1985/shopify) — product collection tab for the Shopify Dawn theme
 
