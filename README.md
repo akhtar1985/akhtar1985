@@ -16,7 +16,7 @@ I build small, fast, zero-dependency tools for the web — sliders, form control
 ## About me
 
 - 🔭 I'm building **Anime Carousel**, **Zidan Select**, **Zikra Slider Pro** and **AR Universal Animation Engine**
-- 💼 I work at **XHTMLChop**
+- 💼 I work at **XHTMLCHOP**
 - 🌱 I like **vanilla JavaScript**, **WordPress**, **Shopify** and **Joomla**
 - 📍 India
 
